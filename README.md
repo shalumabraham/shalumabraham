@@ -9,6 +9,9 @@
   <a href="https://ai.pinnaclepixmatch.com" target="_blank">
     <img src="https://img.shields.io/badge/Pixmatch%20AI-9333EA?style=for-the-badge&logo=sparkles&logoColor=white" alt="Pixmatch AI"/>
   </a>
+  <a href="https://hallelujahtv.in" target="_blank">
+    <img src="https://img.shields.io/badge/Hallelujah%20TV-DB2777?style=for-the-badge&logo=broadcastify&logoColor=white" alt="Hallelujah TV"/>
+  </a>
   <a href="https://www.instagram.com/shalumabraham" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
   </a>
@@ -21,20 +24,32 @@
 
 ### 👋 About Me
 
-- 🚀 **Founder & Product Architect at [Pinnacle Pixmatch](https://www.pinnaclepixmatch.com)** — Building end-to-end SaaS platforms and AI-driven event photo distribution systems (**[Pixmatch AI](https://ai.pinnaclepixmatch.com)**).
-- 💻 **Full-Stack Web & Application Developer** — Crafting modern web apps, desktop utilities (macOS & Windows), and scalable cloud backends.
-- 🎨 **UI/UX & Graphic Designer** — Designing clean, agency-grade interfaces, web experiences, and visual brand assets.
+- 🚀 **Founder & Product Architect at [Pinnacle Pixmatch](https://www.pinnaclepixmatch.com)** — Building end-to-end SaaS platforms and AI-powered event photo distribution systems (**[Pixmatch AI](https://ai.pinnaclepixmatch.com)**).
+- 🌐 **Chief Technology Officer (CTO) at [Hallelujah TV Global Media Network](https://hallelujahtv.in)** — Architecting a unified Christian media and church-tech ecosystem spanning 24/7 Global Gospel Radio, Gospel Films, Church Worship Presenter, News Network, and Next-Gen Church Management SaaS.
+- 💻 **Full-Stack Web & Application Developer** — Building scalable web platforms, desktop apps (macOS & Windows), and cloud infrastructures.
+- 🎨 **UI/UX & Graphic Designer** — Crafting clean, agency-grade interfaces, web experiences, and visual brand identities.
 - 🎥 **Live Streaming & Broadcast Tech** — Engineering custom **OBS Studio plugins**, multi-RTMP pipelines, and bitrate optimization tools.
-- 💡 **All-in-One Tech Builder** — Turning complex creative, broadcast, and business challenges into practical software solutions.
 - 📍 Based in **Kerala, India**.
 
 ---
 
-### 🔥 Featured Projects & Platforms
+### 🌍 Hallelujah TV Digital Ecosystem (`hallelujahtv.in`)
+
+| Platform | URL | Key Capabilities |
+| :--- | :--- | :--- |
+| **Hallelujah Churches CMS** | [`churches.hallelujahtv.in`](https://churches.hallelujahtv.in) | Next-Gen Church Management System with family directories, Sunday offerings & tithe tracking (Excel exports), automated birthday/anniversary greetings, and multi-currency support. |
+| **Church Bible & Song Presenter** | [`htvworship.hallelujahtv.in`](https://htvworship.hallelujahtv.in) | Dual-language Bible & Worship Song Presenter featuring **Auto-Manglish**, **Audio Bible**, **Phone Remote QR**, HDMI 2nd screen output, and **OBS Lower Thirds**. |
+| **24/7 Global Gospel Radio** | [`radio.hallelujahtv.in`](https://radio.hallelujahtv.in) | Non-stop Malayalam & English Christian radio streaming platform with low-data live studio audio, devotionals, and sermons. |
+| **Visual Gospel Films** | [`radio.hallelujahtv.in/gospel-films`](https://radio.hallelujahtv.in/gospel-films) | Word-for-word Gospel Films (**Matthew, Mark, Luke & John**) with Full-Screen mode and Smart TV Casting. |
+| **Hallelujah News Network** | [`news.hallelujahtv.in`](https://news.hallelujahtv.in) | Digital Christian journalism portal covering Kerala & global church news, convention reports, and community updates. |
+
+---
+
+### 🔥 Featured Software & Open-Source Projects
 
 | Project | What It Does |
 | :--- | :--- |
-| **[Pinnacle Pixmatch AI](https://ai.pinnaclepixmatch.com)** | AI facial-recognition event photo delivery SaaS with cloud storage and desktop sync apps for studios. |
+| **[Pinnacle Pixmatch AI](https://ai.pinnaclepixmatch.com)** | AI facial-recognition event photo delivery SaaS with cloud storage and desktop sync apps for photographers & studios. |
 | **[Multi-RTMP-Pro](https://github.com/shalumabraham/Multi-RTMP-Pro)** | Multi-platform live streaming plugin for OBS Studio (YouTube, Facebook, Instagram & Custom RTMP) with a modern dark UI. |
 | **[Smart-Bitrate-Guard](https://github.com/shalumabraham/Smart-Bitrate-Guard)** | Intelligent OBS Studio plugin for dynamic bitrate management and multi-stream bandwidth allocation. |
 
