@@ -58,6 +58,11 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=shalumabraham&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shalumabraham&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=shalumabraham&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/github/followers/shalumabraham?label=Followers&style=for-the-badge&color=4f46e5&labelColor=1e1b4b" />
+  <img src="https://img.shields.io/github/stars/shalumabraham?label=Total%20Stars&style=for-the-badge&color=9333ea&labelColor=1e1b4b" />
+  <img src="https://img.shields.io/badge/Public%20Repos-3-ec4899?style=for-the-badge&labelColor=1e1b4b" />
 </p>
