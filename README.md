@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4f46e5,50:9333ea,100:ec4899&height=220&section=header&text=Shalu%20M%20Abraham&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Founder%20%40%20Pinnacle%20Pixmatch%20%7C%20Web%20%26%20App%20Developer%20%7C%20UI%2FUX%20%26%20Graphic%20Designer%20%7C%20Live%20Streaming%20Tech&descAlignY=60&descSize=14" width="100%"/>
+  <img src="./banner.svg" width="100%" alt="Shalu M Abraham Banner"/>
 </p>
 
 <p align="center">
